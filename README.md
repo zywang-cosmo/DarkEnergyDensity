@@ -2,6 +2,10 @@
 
 Measure the normalized dark energy density **X(z) = ρ_DE(z)/ρ_DE(0)** using the CMB-SPA distance prior, DESI DR2 baryon acoustic oscillations, and one of three Type Ia supernova compilations. The package generates standard Cobaya configurations for spatially flat five-knot X(z), ΛCDM, and CPL (w₀, wₐ) models. It implements the joint **distance analysis** in [Wang & Wang, arXiv:2604.11883](https://arxiv.org/abs/2604.11883). The paper also presents separate full CMB power-spectrum, lensing and flux-averaging analyses.
 
+![Dark energy density at five redshifts from the CMB-SPA distance prior and DESI DR2 BAO, with separate constraints after adding each supernova sample.](docs/figures/dark-energy-density.png)
+
+**Figure 3.** Gray points show CMB-SPA + DESI DR2 BAO alone. Colored points add recalibrated Pantheon+, Union3.1, or DES-Dovekie separately. Error bars show the 68% intervals at the five density knots. Shaded bands show the corresponding 68% intervals for the CPL model. The dotted line marks the cosmological constant, X(z) = 1. [Wang & Wang](https://arxiv.org/abs/2604.11883)
+
 ## How the analysis fits together
 
 | Component | What is computed or measured | Implementation |
