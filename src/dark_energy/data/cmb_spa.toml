@@ -1,0 +1,33 @@
+redshift = 1090.0
+order = [
+    "R",
+    "l_A",
+    "omega_b",
+]
+mean = [
+    1.7500218515257502,
+    301.84068724754326,
+    0.022425058880872588,
+]
+covariance = [
+    [
+        9.193441189184798e-06,
+        -7.2430564205972125e-06,
+        -1.1285965746497797e-07,
+    ],
+    [
+        -7.2430564205972125e-06,
+        0.0045804920536784005,
+        1.7123808539390332e-06,
+    ],
+    [
+        -1.1285965746497797e-07,
+        1.7123808539390332e-06,
+        8.987929612683309e-09,
+    ],
+]
+
+[provenance]
+analysis = "https://arxiv.org/abs/2604.11883"
+quantity = "CMB-SPA distance prior from the flat Lambda-CDM chain including lensing reconstruction"
+definition = "R and acoustic angular scale evaluated at fixed z_star=1090"

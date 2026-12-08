@@ -1,0 +1,1 @@
+Zhenyuan Wang and Yun Wang provide the derived CMB and supernova distance summaries in this package under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the authors, cite the analysis and surveys, link the license and describe modifications. The software uses the [MIT License](LICENSE). Original survey releases retain their own terms.

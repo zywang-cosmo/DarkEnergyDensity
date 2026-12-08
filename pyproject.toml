@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dark-energy-density"
+version = "0.1.0"
+description = "Reconstruct dark energy density from CMB-SPA, DESI DR2 BAO and supernova distances"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "DATA-LICENSE.md"]
+authors = [{name = "Zhenyuan Wang"}, {name = "Yun Wang"}]
+dependencies = [
+ "cobaya>=3.6.2,<3.7", "camb>=1.6,<2.1", "numpy>=1.24", "scipy>=1.10",
+ "sne-rp-likelihood @ https://github.com/zywang-cosmo/CompressedSNeLogrp/releases/download/v0.1.0/sne_rp_likelihood-0.1.0-py3-none-any.whl",
+]
+
+[project.scripts]
+dark-energy-config = "dark_energy.config:main"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.package-data]
+dark_energy = ["data/*.toml"]

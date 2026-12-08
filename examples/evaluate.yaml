@@ -1,0 +1,28 @@
+theory:
+  dark_energy.DensityCAMB:
+    path: global
+    extra_args:
+      num_massive_neutrinos: 1
+      nnu: 3.044
+      dark_energy_model: ppf
+likelihood:
+  dark_energy.CMBDistancePrior: null
+  bao.desi_dr2: null
+  dark_energy.SupernovaDistances:
+    dataset: pantheonplus_recalibrated
+params:
+  ombh2: 0.02237
+  omch2: 0.12
+  H0: 67.5
+  mnu: 0.06
+  tau: 0.055
+  As: 2.1e-09
+  ns: 0.965
+  omegam: null
+  X_1: 1.0
+  X_2: 1.0
+  X_3: 1.0
+  X_4: 1.0
+  X_5: 1.0
+sampler:
+  evaluate: {}

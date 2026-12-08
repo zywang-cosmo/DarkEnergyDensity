@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the dark energy analysis and the input surveys."
+title: DarkEnergyDensity
+version: 0.1.0
+type: software
+authors:
+  - family-names: Wang
+    given-names: Zhenyuan
+  - family-names: Wang
+    given-names: Yun
+repository-code: "https://github.com/zywang-cosmo/DarkEnergyDensity"
+references:
+  - type: article
+    title: "Model-independent Constraints on Dark Energy Density from CMB-SPA, DESI DR2 BAO, and Updated Type Ia Supernova Compilations"
+    authors:
+      - family-names: Wang
+        given-names: Zhenyuan
+      - family-names: Wang
+        given-names: Yun
+    url: "https://arxiv.org/abs/2604.11883"
+    year: 2026
